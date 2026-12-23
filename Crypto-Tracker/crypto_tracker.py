@@ -135,4 +135,3 @@ while True:
 
     time.sleep(check_time * 60)
 
-# App password =  
